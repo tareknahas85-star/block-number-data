@@ -15,6 +15,7 @@
 # block-number-data
 
 **لستة أرقام السبام المشتركة لتطبيق [Hush](https://github.com/tareknahas85-star/Hush).**
+
 *The shared spam-number list for the [Hush](https://github.com/tareknahas85-star/Hush) call blocker.*
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-D84A32.svg)](LICENSE)
